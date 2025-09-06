@@ -1,0 +1,102 @@
+.inner-header{min-height: 100vh;}
+
+
+.hero-header{position: relative;min-height:100vh;
+  .bg-layer{z-index: -1;background-repeat: no-repeat;
+    background-position: center bottom, left bottom, right center;
+    background-size: 100% 90%, contain, contain;
+  }
+  .hero-txt-pnl{
+    display: flex;width: 100%;z-index: 9;flex-direction: column;justify-content: center;align-items: center;
+    gap: 50px;height:100vh;min-height:700px;
+    @media(max-width:767px){min-height: unset;height:auto;padding-top:120px;} 
+    @media(max-width:575px){gap:0px;padding-top:80px;} 
+    h1{display: flex;font-size: 140px;justify-content: space-between;animation: textx 1s linear;
+     @media(max-width:1400px){font-size: 120px;} 
+      @media(max-width:1200px){font-size: 100px;} 
+      @media(max-width:991px){font-size: 80px;} 
+      @media(max-width:767px){font-size: 60px;} 
+      @media(max-width:575px){font-size: 40px;} 
+    }
+    p{max-width: 420px;font-size: 16px;animation: texty 1s linear;
+      @media(max-width:991px){max-width: 320px;} 
+      @media(max-width:767px){max-width: 100%;} 
+      
+    }
+    button{animation: texty 1s linear;}
+  }
+}
+
+// Tokenomics Header
+.tokenomics-header{min-height: calc(100vh - 140px);position: relative;margin-top: 115px;
+  padding:80px 70px 50px;justify-content: center;align-items: center;display: flex;
+  @media(max-width:1400px){margin-top: 110px;} 
+  @media(max-width:1200px){padding:40px 50px 40px;margin-top: 100px;} 
+  @media(max-width:991px){padding:40px 20px 40px;margin-top: 90px;}
+  @media(max-width:575px){margin-top: 70px;}
+  &:before{
+    position: absolute;content: "";left: 0;right: 0;bottom: 0;top: 0;border-radius: 40px;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.49), rgba(0, 0, 0, 0.49));z-index: -1;
+    @media(max-width:767px){border-radius: 20px;}
+  }
+  .bg-layer{z-index: -2;border-radius: 40px;opacity: 1;
+    background-attachment: fixed;background-position: center top;background-repeat: no-repeat;background-size: cover;
+    @media(max-width:767px){border-radius: 20px;}
+  }
+  h5{color: $white;font-family: $Montserrat;font-weight: 500;margin-bottom: 30px;}
+  h1{font-size: 110px;color: $white;
+    span{color: $color;}
+     @media(max-width:1400px){font-size: 80px;}
+     @media(max-width:1200px){font-size: 60px;}
+     @media(max-width:991px){font-size: 45px;}
+     @media(max-width:767px){font-size: 60px;}
+     @media(max-width:575px){font-size: 50px;}
+  }
+}
+// Tokenomics Header
+
+/* Contact Header
+===================== */
+.contact-header{padding-top: 150px;text-align: center;position: relative;text-align: center;
+    @media(max-width:1200px){padding-top: 120px;}
+    @media(max-width:991px){padding-top: 100px;}
+    @media(max-width:575px){padding-top: 80px;}
+  .contact-header-inner{position: relative;display: inline-block;margin: 0 auto;
+      @include animation-anime(textx, 1.0s, linear);
+    &:before{
+      position: absolute;content: "";right: 30px;bottom: 30px;
+      width: 80px;height: 80px;z-index: 3;
+      background-image: url(../assets/Images/Icons/arrow-down.png);
+      background-size: 100% 100%;cursor: pointer;transform: translateY(0);
+      animation: floatY 2s ease-in-out infinite;
+      @media(max-width:991px){width: 50px;height: 50px;right: 10px;bottom: 10px;}
+      @media(max-width:767px){width: 40px;height: 40px;}
+      @media(max-width:575px){width: 20px;height: 20px;}
+    }
+  }
+  .txt-pnl{position: absolute;left: 0;right: 0;bottom: 0;top: 0;display: flex;justify-content: center;align-items: center;z-index: 2;}
+  h1{color: $white;font-size: 200px;margin: 0;line-height: 0;
+      @include animation-anime(text-x, 1.0s, linear);
+     @media(max-width:1600px){font-size: 160px;}
+     @media(max-width:1400px){font-size: 140px;}
+     @media(max-width:1200px){font-size: 100px;}
+     @media(max-width:991px){font-size: 80px;}
+     @media(max-width:767px){font-size: 50px;}
+     @media(max-width:575px){font-size: 40px;}
+  }
+  h4{position: absolute;left: 0;bottom: 0;color: $green;font-family: $Montserrat;font-weight: 600;z-index: 4;
+      @include animation-anime(texty, 1.0s, linear);
+  @media(max-width:1600px){font-size: 22px;}
+  @media(max-width:1400px){font-size: 18px;}
+  @media(max-width:1200px){font-size: 15.5px;}
+  @media(max-width:991px){font-size: 12px;}
+  @media(max-width:767px){font-size: 8.5px;}
+  @media(max-width:575px){font-size: 12px;bottom:-45px;text-align:center;right:0;}
+  }
+}
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-10px); }
+}
+/* Contact Header
+===================== */

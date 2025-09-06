@@ -1,0 +1,45 @@
+// How It Works
+.how-it-works{position: relative;min-height: 1000px;padding-top: 80px;padding-bottom: 80px;
+    @media(max-width:767px){min-height: unset;padding-bottom: 120px;}
+    .bg-layer{z-index: -1;background-repeat: no-repeat;background-size: auto 80%, 400px, 400px;
+        background-position: 45% top, center right, center left;top:-5px;
+        @media(max-width:1400px){background-position: 42% top, center right, center left;}
+        @media(max-width:1200px){background-size: auto 80%, 300px, 300px;background-position: 40% top, center right, center left;}
+        @media(max-width:991px){background-position: 33% top, center right, center left;}
+        @media(max-width:767px){background-size: auto auto, 200px, 200px;background-position: center top, center right, center left;}
+    }
+    .marquee-cntnr{position: absolute;left: 0;right: 0;bottom: 20px;z-index: 4;overflow: hidden;
+        p {display: inline-block;font-size: 20px;white-space: nowrap;margin: 0;padding: 5px;margin-bottom:5px;text-transform: uppercase;
+            &:first-child {animation: scroll-left 100s linear infinite;background-color: $color;color: $white;}
+            &:last-child {animation: scroll-right 100s linear infinite;background-color: $green;color: $white;}
+
+              @media(max-width:767px){font-size: 16px;}
+        }
+    }
+}
+// How It Works
+@keyframes scroll-left {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+@keyframes scroll-right {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
+}
+// Tokenization Section
+.tokenization-section{padding-top: 120px;padding-bottom: 150px;position: relative;
+     @media(max-width:767px){padding-bottom: 50px;padding-top: 80px;}
+     @media(max-width:575px){padding-bottom: 50px;padding-top: 50px;text-align:center;}
+    .bg-layer{z-index: -1;}
+}
+// Tokenization Section
+
+// Investing Tomorrow
+.investing-tomorrow {padding-top: 50px;margin-top: 80px;position: relative;
+    .bg-layer{bottom: 130px;left: 50px;right: 50px;border-radius: 50px;width: unset;z-index: -1;height:unset;
+        @media(max-width:1200px){left: 20px;right: 20px;}
+        @media(max-width:767px){left: 10px;right: 10px;border-radius: 30px;}
+    }   
+}
+// Investing Tomorrow

@@ -1,0 +1,81 @@
+// Contact Page
+.contact-page{padding-top: 100px;padding-bottom: 70px;
+  @media(max-width:991px){padding-top: 60px;padding-bottom: 40px;}
+}
+// Contact Page
+
+.tokenomics-page{padding-top: 80px;padding-bottom: 60px;
+  @media(max-width:991px){padding-top: 60px;padding-bottom: 40px;}
+}
+.tokenomics-pnl{
+    position: relative;text-align: center;padding-top:80px;padding-bottom: 80px;
+    .bg-layer{z-index: -1;background-attachment: fixed;background-position: center top;background-repeat: no-repeat;background-size: cover;}
+    h2,h4{color: $white;}
+    h4{font-family: $Montserrat;font-weight: 500;}
+      @media(max-width:991px){padding-top: 50px;padding-bottom: 50px;}
+}
+.stayupdate-section{padding-top: 80px;padding-bottom: 80px;
+  @media(max-width:991px){padding-top: 50px;padding-bottom: 50px;}
+}
+
+// Terms Policy Pages
+.inner-content{
+  h3{font-size: 30px;font-weight: 700;
+    @media(max-width:767px){font-size: 26px;}
+  }
+  h4{font-size: 24px;font-weight: 700;
+    @media(max-width:767px){font-size: 22px;}
+  }
+  h5{font-size: 20px;font-weight: 700;
+    @media(max-width:767px){font-size: 18px;}
+  }
+  h6{font-size: 18px;font-weight: 700;
+    @media(max-width:767px){font-size: 16px;}
+  }
+  p{font-size: 18px;font-weight: 400;
+    b{font-size: 20px;}
+    @media(max-width:767px){font-size: 16px;
+      b{font-size: 18px;}
+    }
+  }
+}
+.inner-content{padding-top: 150px;padding-bottom:30px;
+  @include animation-anime(textx, 1.0s, linear);
+  @media(max-width:991px){padding-top: 100px;}
+  h3{color: $black;margin-bottom: 25px;}
+  h4{color: $black;margin-bottom: 20px;}
+  h5{color: $black;margin-bottom: 20px;}
+  h6{color: $black;margin-bottom: 20px;}
+  p{color: $black;margin-bottom: 20px;
+    a{color: $color;}
+    .red-color{
+      color: red;
+    }
+  }
+  &.terms-page{
+    h3,h4,h5,h6{
+      a{color: $color;}
+    }
+  }
+  &.conten-privacy{
+    h6{padding-left: 15px;position: relative;
+      &:before{
+        position: absolute;content: "";
+        background-color: $black;width: 8px;height: 8px;
+        left: 0;top: 6px;
+      }
+    }
+  }
+  .dot-list{
+    display: inline-block;width: 100%;margin-bottom:10px;padding-left:10px;color: $black;
+    li{display: inline-block;width: 100%;margin-bottom:10px;padding-left: 15px;position: relative;color: $black;
+      b{display: inline-block;color: $black;}
+      &:before{
+       position: absolute;content: "";
+       left: 0;top: 10px;width: 5px;height: 5px;background-color: $black;@include bd-radius(50px);
+      }
+    }
+  }
+}
+.spacer-div{padding-left: 25px;}
+// Terms Policy Pages

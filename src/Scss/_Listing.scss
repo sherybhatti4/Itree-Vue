@@ -1,0 +1,56 @@
+// Contact List
+.contact-list{display: flex;flex-direction: column;gap: 5px;
+    li{
+        font-size: 16px;display: flex;color:$dark;align-items: center;gap:8px;font-weight:600;
+        a{font-size: 16px;display: flex;color:$dark;align-items: center;gap:8px;font-weight:600;
+            &:hover{color: $color;}
+        }
+        img{max-width: 65px;transform: scale(0.8);
+        @media(max-width:575px){max-width: 45px;}
+        }
+        &:hover img{transform: scale(0.9);}
+    }
+}
+// Contact List
+
+// Social List
+.social-list{display: flex;gap: 12px;justify-content: center;border-top: 3px solid rgba(0, 0, 0, 0.4);padding-top:20px;
+    margin: 0;
+    li{
+        a{font-size: 18px;display: flex;color:$dark;align-items: center;gap:10px;font-weight:600;
+            &:hover{color: $color;}
+            img{max-width: 65px;transform: scale(0.8);
+            @media(max-width:575px){max-width: 45px;}
+            }
+            &:hover img{transform: scale(0.9);}
+        }
+        
+    }
+}
+// Social List
+
+// Tokenization List
+.tokenization-list{display: flex;flex-direction: column;gap: 20px;margin-top:30px;width: 100%;max-width:600px;
+    @media(max-width:575px){justify-content: center;align-items: center;}
+    li{display: flex;gap: 15px;align-items: center;background: rgba(169, 238, 48, 0.5);padding: 15px;border-radius:50px;
+        @media(max-width:1200px){padding: 10px;}
+        @media(max-width:575px){flex-direction: column;
+            justify-content: center;align-items: center;
+            text-align: center;border-radius:15px;
+            padding:20px;max-width:280px;
+        }
+        .img-pnl{
+            display: inline-flex;justify-content: center;align-items: center;flex-shrink: 0;
+            background-color: $green;border-radius: 50%;width: 60px;height: 60px;
+            img{max-width: 60%;}
+        }
+        .txt-pnl{text-align: left;
+            @media(max-width:575px){text-align: center;}
+            h4,
+            p{color: $dark;margin: 0;}
+            p{font-weight: 500;font-size: 16px;}
+        }
+
+    }
+}
+// Tokenization List

@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Calvoria Stelline';
+    src: url('CalvoriaStelline-Regular.woff2') format('woff2'),
+        url('CalvoriaStelline-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

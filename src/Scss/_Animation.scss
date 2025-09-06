@@ -1,0 +1,133 @@
+/* Animation */
+@-webkit-keyframes transright {
+  0%   {-webkit-transform: translateX(50px);opacity: 0;}
+  100% {-webkit-transform: translateX(0px);opacity: 1;}
+}
+@-moz-keyframes transright {
+  0%   {-moz-transform: translateX(50px);opacity: 0;}
+  100% {-moz-transform: translateX(0px);opacity: 1;}
+}
+@keyframes transright {
+  0%   {transform: translateX(50px);opacity: 0;}
+  100% {transform: translateX(0px);opacity: 1;}
+}
+
+@keyframes opacityanime {
+  0%{opacity: 0;}
+  100% {opacity: 1;}
+}
+/* Animation */
+
+/* Animation */
+.textx{animation: textx 1s linear;-webkit-animation: textx 1.2s linear;}
+.text-x{animation: text-x 1s linear;-webkit-animation: text-x 1.2s linear;}
+.texty{animation: texty 1s linear;-webkit-animation: texty 1.2s linear;}
+.text-y{animation: text-y 1s linear;-webkit-animation: text-y 1.2s linear;}
+
+@keyframes spananime{    
+  0%{transform: rotate(-15deg);}
+  50%{transform: rotate(-5deg);}
+  100%{transform: rotate(-15deg);}
+}
+@keyframes smileanime{    
+  0%{transform: skewY(-10deg);}
+  50%{transform: skewY(0deg);}
+  100%{transform: skewY(-10deg);}
+}
+@keyframes rotationanime{    
+  0%{transform: rotate(0deg);}
+  25%{transform: rotate(22deg);}
+  50%{transform: rotate(0deg);}
+  75%{transform: rotate(-22deg);}
+  100%{transform: rotate(0deg);}
+}
+@keyframes scaleanime{    
+  0%{transform: scale(1);}
+  50%{transform: scale(1.02);}
+  100%{transform: scale(1);}
+}
+@-webkit-keyframes textx{
+    0% { -webkit-transform: translateY(100px);opacity: 0; }
+    100% { -webkit-transform: translateY(0px);  opacity: 1;}
+}
+@keyframes textx{    
+    0%{transform: translateY(100px);opacity: 0;}
+    100%{transform: translateY(0px);opacity: 1;}
+}
+
+@-webkit-keyframes text-x{
+    0% { -webkit-transform: translateY(-100px);opacity: 0; }
+    100% { -webkit-transform: translateY(0px);  opacity: 1;}
+}
+@keyframes text-x{    
+    0%{transform: translateY(-100px);opacity: 0;}
+    100%{transform: translateY(0px);opacity: 1;}
+}
+
+@-webkit-keyframes texty{
+    0% { -webkit-transform: translateX(100px);opacity: 0; }
+    100% { -webkit-transform: translateX(0px);  opacity: 1;}
+}
+@keyframes texty{    
+    0%{transform: translateX(100px);opacity: 0;}
+    100%{transform: translateX(0px);opacity: 1;}
+}
+
+@-webkit-keyframes text-y{
+    0% { -webkit-transform: translateX(-100px);opacity: 0; }
+    100% { -webkit-transform: translateX(0px);  opacity: 1;}
+}
+@keyframes text-y{    
+    0%{transform: translateX(-100px);opacity: 0;}
+    100%{transform: translateX(0px);opacity: 1;}
+}
+/* Animation */
+
+@media(min-width:992px){
+  .tokenomics-pnl,.stay-update-post{
+    &.scroll-anime{
+      &.anime{
+        .reg-btn,
+        h2,h4{animation: textx 1s linear;}
+      }
+    }
+  }
+  .post-box.scroll-anime{
+    &.anime{
+      .post-four{
+        &:nth-of-type(1){animation: textx 1s linear;}
+        &:nth-of-type(2){animation: text-x 1s linear;}
+        &:nth-of-type(3){animation: texty 1s linear;}
+        &:nth-of-type(4){animation: text-y 1s linear;}
+      }
+    }
+  }
+  .tokenization-section{
+    &.anime{
+      h2,h5{animation: text-y 1s linear;}
+      .tokenization-list{animation: texty 1s linear;}
+    }
+  }
+  .question-post{
+    &.anime{
+      h5,a,h2{animation: text-y 1s linear;}
+      .question-list{animation: texty 1s linear;}
+    }
+  }
+  .who-we-are-post,
+  .future-post, 
+  .greener-post{
+    &.anime{animation: textx 1s linear;}
+  }
+  .how-it-works{
+    &.anime{
+      h3,h2{animation: texty 1s linear;}
+      .how-it-works-post{
+        &:nth-of-type(1){animation: texty 1s linear;}
+        &:nth-of-type(2){animation: text-y 1s linear;}
+        &:nth-of-type(3){animation: texty 1s linear;}
+        &:nth-of-type(4){animation: text-y 1s linear;}
+      }
+    }
+  }
+}

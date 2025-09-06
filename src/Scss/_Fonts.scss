@@ -1,0 +1,31 @@
+$Montserrat: "Montserrat", sans-serif;
+body{font-family: $Montserrat;font-optical-sizing: auto;font-weight: normal;font-style: normal;}
+@font-face {
+    font-family: 'Calvoria Stelline';
+    src: url('../assets/Fonts/CalvoriaStelline-Regular.woff2') format('woff2'),
+        url('../assets/Fonts/CalvoriaStelline-Regular.woff') format('woff');
+    font-weight: normal;font-style: normal;font-display: swap;
+}
+h1,h2,h3,h4,h5,h6{font-family: 'Calvoria Stelline';}
+h2{ font-size: 65px;font-weight: 400;
+  @media(max-width:1400px){font-size: 60px;}
+    @media(max-width:1200px){font-size: 50px;}
+    @media(max-width:991px){font-size: 45px;}
+    @media(max-width:767px){font-size: 35px;}
+    @media(max-width:575px){font-size: 30px;}
+}
+h3{font-size: 34px;font-weight: 400;
+  @media(max-width:1200px){font-size: 24px;}
+  @media(max-width:991px){font-size: 22px;}
+  @media(max-width:767px){font-size: 20px;}
+  @media(max-width:575px){font-size: 20px;}
+}
+h4{font-size: 25px;font-weight: 400;
+  @media(max-width:991px){font-size: 22px;}
+  @media(max-width:767px){font-size: 20px;}
+}
+h5{font-size: 20px;font-weight: 500;font-family:$Montserrat;
+  @media(max-width:991px){font-size: 18px;}
+}
+h6{font-size: 16px;font-weight: 400;}
+p{font-size: 18px;}
